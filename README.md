@@ -31,3 +31,7 @@ Este repositório contém a solução do Mini-Projeto de Análise de Dados de Ve
 ├── SalesInsight_PY___Análise_e_Visualização_de_Dados_de_Vendas.ipynb
 ├── salesinsight_py___análise_e_visualização_de_dados_de_vendas.py
 └── README.md
+## 📌 Links de Entrega
+
+* **Quadro Kanban (Gestão de Tarefas):** https://github.com/users/SimeiDiniz/projects/1/views/1
+* **Vídeo de Demonstração (Até 5 min):** *[Vídeo em gravação - link será atualizado em breve]*
